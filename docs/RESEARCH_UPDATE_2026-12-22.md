@@ -1,0 +1,31 @@
+# Earnest 2.0 — research update, 2026-12-22
+
+Originator: Lehman (Mac) McLemore. AI-assisted research collaboration with Willow, Claude and Meta Muse. All rights reserved; see LICENSE.
+
+## Origins and scope
+The immediate origin was an attempt to explain to Claude how computational tooling could access audio despite interface limitations. The working hypothesis is that representation, tooling and feedback can expose relationships otherwise inaccessible to a reasoning system. Audio is the experimental medium, not the ultimate scope. Mac's analogies are hypothesis generators, not proofs.
+
+## Architecture
+Immutable observation O, executable stamp S, residual R = O - Render(S). Enigma is a phase-preserving 2D complex stereo representation; Radar is a separate geometric conversion with absolute time, frequency and interchannel relationship coordinates. Preserve provenance between them. Separation is mathematics; regrouping is logic. Confidence scores for detection, ownership, relationships and held-out prediction are not calibrated probabilities without validation.
+
+For single-source stereo, q = X_R/X_L = H_R/H_L where defined. For two sources with known signatures q1,q2, q=(q1 A+q2 B)/(A+B), hence B/A=(q-q1)/(q2-q) where defined. Unknown signatures are not generally identifiable from mixture alone. Split-path steering P(delta)=|exp(j delta/2)L+exp(-j delta/2)R|^2 exposes relative phase through constructive and destructive interference.
+
+## Reported evidence, not independent replication
+Muse reported synthetic 443.7 and 451.9 Hz components with distinct IPDs, null depths -31.6 and -42.9 dB and over 100x reduction in recomposition residual after split-path refinement. Longer coherent analysis was used than the original 2D baseline, so attribution to geometry alone is not established. Coincident stationary sources collapsed to one observed stereo ratio; varying envelopes supplied additional evidence but did not establish blind uniqueness. Earlier triangle interpolation tested the wrong hypothesis, not the separate Radar conversion. Greedy subtraction overfit held-out signals; noisy degree estimation was unstable. Earlier transport experiments reported zero BER even under faults, insufficient stress testing; clock drift was confused with timing. No trained learner or cross-domain transfer demonstrated.
+
+## Master room solve — new hypothesis
+Mac reports hearing kick and room smear in the current isolation. No quantitative or independently verified result for this new stage yet. For a shared linear reflection operator H and direct sources S_i:
+O = sum_i S_i + H * sum_i S_i + R.
+Generalize to R_room(t)=integral H(t,tau) S(t-tau) d tau. Allow source-specific sends, stereo matrix paths, and separate nonlinear master processing. Estimate stationary response first; introduce constrained automation only when supported by held-out evidence. Repeated kick transients are candidate excitation, not known dry impulses. Construct predicted reflections, subtract phase-coherently, rebuild Radar confidence and regroup. Distinguish direct leakage, reverberation, source envelope, sidechain and master dynamics. Fit across occurrences, freeze and predict withheld sections. Shared room factorization is a model assumption, not a universal property of mixes.
+
+## Reference policy
+Use Mac's Out of Breath as the intended real-audio reference, subject to confirming redistribution rights. No original stems available. No audio is added by this update. Third-party recordings and derivatives remain excluded, including contaminated/. Synthetic known-answer controls remain necessary. Use NumPy and SciPy only as third-party dependencies for the next isolation experiment. Existing ignore rules exclude audio; any future authorized fixture requires a narrowly scoped exception after rights review.
+
+## Evidence-directed decomposition and learning
+The research goal is to discover useful problem boundaries rather than simply append pipeline stages. Preserve observation, initial decomposition, contradiction, question, alternative representation, executable revision and verification result. Graph coordinate transformations can expose simpler relationships but do not establish causality. Distinguish changing a parameter, changing a function, changing coordinates and introducing a latent variable. Use restricted operator grammar, complexity penalties, rival hypotheses, uncertainty and independent held-out verification. Select probes by expected discrimination or information gain under resource constraints. Deterministic views of the same observation are not independent evidence. Forward/inverse consistency may be algebraic identity, not proof. Read/write symmetry could support inspectable acoustic analysis and synthesis; human-like hearing, general mathematical learning and transfer remain hypotheses.
+
+## Next experiment
+Compare current isolation, direct kick subtraction, stationary room cancellation, automated room cancellation and joint master/inner refinement. Equal-duration coherent baselines, matched compute where feasible, synthetic known dry sources and hidden room parameters, withheld real sections, and deliberately nonidentifiable controls. Measure kick-correlated leakage, target preservation, stereo coherence, held-out prediction and runtime. Export level-matched WAVs of each stage, estimated kick, room, recomposition and residual privately until rights verified. Do not infer correct stems from exact mixture sum.
+
+## Review mandate
+Claude should audit equations, implementation and experimental validity independently; identify prior art (inverse problems, system identification, interferometry, blind deconvolution, symbolic regression, active experimental design), identify circular tests, propose decisive falsifiers and distinguish reported results from reproduced results. Inspect the existing public code and docs; this remains a selective research export, not the complete private lab. Do not invent missing measurements or claim unimplemented capabilities. The architecture must expose its own failures as readily as competing explanations. The ultimate research question is whether structured residuals can guide discovery of representations and problem decomposition, with transferable learning tested separately from acoustic success.
