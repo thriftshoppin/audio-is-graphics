@@ -1,0 +1,44 @@
+{
+ "digital silence": {
+  "flac_md5": "MD5=00bd8c7412cac407acdb305cbc7a7da3",
+  "flac_bytes": 10346
+ },
+ "music with nothing carried, exact model taken off": {
+  "max_abs": 0.0,
+  "flac_md5_equals_silence": true,
+  "flac_bytes": 10346,
+  "carrier_strength": 0.0
+ },
+ "silence through the spectrum and back": {
+  "max_abs": 0.0
+ },
+ "music through the spectrum and back, minus music": {
+  "max_abs": 1.6653345369377348e-16,
+  "flac_md5_equals_silence": true
+ },
+ "silence through MP3 152k": {
+  "max_abs": 0.0,
+  "flac_md5_equals_silence": true,
+  "samples_out_minus_in": 0
+ },
+ "music, nothing carried, through MP3, exact model taken off": {
+  "leftover_db_below_music": -26.01549268183433,
+  "flac_md5_equals_silence": false,
+  "flac_bytes": 340440,
+  "carrier_strength": 0.013914271855917523
+ },
+ "music, nothing carried, through MP3, model through the same MP3 taken off": {
+  "max_abs": 0.0,
+  "flac_md5_equals_silence": true,
+  "flac_bytes": 10346,
+  "carrier_strength": 0.0
+ },
+ "decoder on nothing": {
+  "picture_out": "all black",
+  "rows_pass_check": 0,
+  "carrier_strength": 0.0
+ },
+ "reference: a real picture present": {
+  "carrier_strength": 0.06501546374339016
+ }
+}
