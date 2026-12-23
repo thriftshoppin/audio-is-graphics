@@ -1,0 +1,119 @@
+{
+ "solid black": {
+  "exact project": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "four planted mistakes": {
+   "pixels_match": 0.906005859375,
+   "rows_pass_check": 48,
+   "wrong_pixels": 385,
+   "wrong_pixels_outside_planted_windows": 0,
+   "rows_with_a_wrong_pixel": 16
+  },
+  "no model": {
+   "pixels_match": 0.02099609375,
+   "rows_pass_check": 0,
+   "wrong_pixels": 4010
+  },
+  "after MP3, exact model": {
+   "pixels_match": 0.87255859375,
+   "rows_pass_check": 1,
+   "wrong_pixels": 522
+  },
+  "after MP3, model through same MP3": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "dead pipe (silence in)": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 0,
+   "wrong_pixels": 0
+  },
+  "stuck pipe (all orange out)": {
+   "pixels_match": 0.0,
+   "rows_pass_check": 0,
+   "wrong_pixels": 4096
+  }
+ },
+ "solid orange": {
+  "exact project": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "four planted mistakes": {
+   "pixels_match": 0.9052734375,
+   "rows_pass_check": 49,
+   "wrong_pixels": 388,
+   "wrong_pixels_outside_planted_windows": 0,
+   "rows_with_a_wrong_pixel": 15
+  },
+  "no model": {
+   "pixels_match": 0.027099609375,
+   "rows_pass_check": 0,
+   "wrong_pixels": 3985
+  },
+  "after MP3, exact model": {
+   "pixels_match": 0.878662109375,
+   "rows_pass_check": 2,
+   "wrong_pixels": 497
+  },
+  "after MP3, model through same MP3": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "dead pipe (silence in)": {
+   "pixels_match": 0.0,
+   "rows_pass_check": 0,
+   "wrong_pixels": 4096
+  },
+  "stuck pipe (all orange out)": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 0,
+   "wrong_pixels": 0
+  }
+ },
+ "checkerboard": {
+  "exact project": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "four planted mistakes": {
+   "pixels_match": 0.90576171875,
+   "rows_pass_check": 48,
+   "wrong_pixels": 386,
+   "wrong_pixels_outside_planted_windows": 0,
+   "rows_with_a_wrong_pixel": 16
+  },
+  "no model": {
+   "pixels_match": 0.0234375,
+   "rows_pass_check": 0,
+   "wrong_pixels": 4000
+  },
+  "after MP3, exact model": {
+   "pixels_match": 0.87060546875,
+   "rows_pass_check": 0,
+   "wrong_pixels": 530
+  },
+  "after MP3, model through same MP3": {
+   "pixels_match": 1.0,
+   "rows_pass_check": 64,
+   "wrong_pixels": 0
+  },
+  "dead pipe (silence in)": {
+   "pixels_match": 0.0,
+   "rows_pass_check": 0,
+   "wrong_pixels": 4096
+  },
+  "stuck pipe (all orange out)": {
+   "pixels_match": 0.5,
+   "rows_pass_check": 0,
+   "wrong_pixels": 2048
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "bits_per_second": 2000.0,
+ "seconds": 17.408,
+ "music_rms_db": -21.343891541469958,
+ "R0": {
+  "rows_ok": 64
+ },
+ "R1": {
+  "rows_ok": 64
+ },
+ "R2": {
+  "rows_broken": 16,
+  "each_mistake_rows_broken": {
+   "bass 1 dB loud": 4,
+   "lead note missing": 2,
+   "bass filter left out": 7,
+   "lead one sample late": 3
+  },
+  "share_of_broken_rows_in_a_window": 1.0,
+  "rows_outside_windows": 46,
+  "rows_outside_windows_ok": 46,
+  "model_error_db_below_music": {
+   "bass 1 dB loud": -19.67350147474866,
+   "lead note missing": -6.938754326427226,
+   "bass filter left out": -10.789995023891706,
+   "lead one sample late": -25.77269431824417
+  },
+  "windows_s": {
+   "bass 1 dB loud": [
+    3.0,
+    4.0
+   ],
+   "lead note missing": [
+    7.09090909090909,
+    7.363636363636362
+   ],
+   "bass filter left out": [
+    10.0,
+    11.5
+   ],
+   "lead one sample late": [
+    14.0,
+    15.0
+   ]
+  }
+ },
+ "R3": {
+  "rows_ok": 0
+ },
+ "R4": {
+  "carrier -30 dB": {
+   "rows_ok_exact_model": 1,
+   "rows_ok_model_through_same_mp3": 64,
+   "lag_samples": 0,
+   "leftover_db_below_music": -25.681981769211134
+  },
+  "carrier -20 dB": {
+   "rows_ok_exact_model": 61,
+   "rows_ok_model_through_same_mp3": 64,
+   "lag_samples": 0,
+   "leftover_db_below_music": -23.633357908391154
+  },
+  "carrier -10 dB": {
+   "rows_ok_exact_model": 64,
+   "rows_ok_model_through_same_mp3": 64,
+   "lag_samples": 0,
+   "leftover_db_below_music": -16.96838191415381
+  }
+ }
+}
