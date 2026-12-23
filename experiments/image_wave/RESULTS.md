@@ -48,3 +48,9 @@ Not verified: other encoders or bitrates; hashes at more than 16 bits.
 
 ## In this repository
 Graphs: `figures/image_wave/`. Result files sit beside the code. To run from this folder: `python3 image_wave.py out`, then `python3 flat_fields.py out`, then `python3 null_test.py`. Needs NumPy, SciPy, matplotlib and ffmpeg with an MP3 encoder. Made-up music only; no recording is used or included.
+
+## Corrections, added 2026-12-23 (from an independent audit of this test)
+1. **"MP3 at 152k" was 160k fixed rate.** The encoder rounds 152k up to 160k.
+2. **"The model through the same MP3 gives exactly zero" claimed too much.** In the null test the same array was encoded twice, which only shows the encoder is repeatable. In the picture test (model without the carrier) all rows did come back. But on a denser made-up signal, a start offset, a rate change or a 0.1 dB model error caps the cancellation at 27 to 32 dB under the signal, and a variable-rate against fixed-rate mismatch gives no gain at all. It works with the exact encoder and a near-exact model only.
+3. **The carrier-strength reading does not give a "no signal" answer.** Plain music with no picture reads 0.278, against 0.065 for a real picture. It separates the cases only after an exact model has been taken off.
+4. **The picture test shows less than stated.** "Every row away from the mistakes passes" is true by construction, because the model equals the music there. The row map is a block-by-block level meter on the leftover with a fixed threshold: a 0.1 dB bass error everywhere (40 dB under) breaks 0 rows, and nothing quieter than about 30 dB under the music shows. The picture displays that meter; it is not a new measurement. What holds: each planted mistake broke at least one row, and the MP3 leftover follows the music.
