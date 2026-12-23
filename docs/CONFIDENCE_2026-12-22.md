@@ -113,3 +113,14 @@ The sheet is narrow at its two ends, not in its middle. Below, it lacks the obse
 
 ## Next step
 Use planted sounds as the ruler on real audio: set the temperature on half of a song's blocks, check the percentages on the other half. Until "80%" means 80% there, confidence numbers about a song's own instruments should not be believed.
+
+## Corrections, added 2026-12-23 (from an independent audit of the first pass, run by a different model; re-runs were small, 31 to 56 slots, so they show direction, not exact rates)
+1. **"Attack took it from 67% to 99.7%" names the wrong cause.** The 67% model was not given the bass's true note shape, and most of its misses were inventing a second instrument where there was none. In the re-run, right start times alone barely helped; giving it the bass's true shape gave 56 of 56. The gain is mostly "the right note shape", not "attack timing".
+2. **"Unknown source: 0 false finds" holds only when the unknown's exact recipe is on the method's list.** A saw-like stranger resembling instrument B was CONFIRMED as B in 13 of 31.
+3. **"True ties came back cannot-tell" were shared-teeth cases, not true ties.** The audio does separate them: present ranked above absent about 87% of the time. The method had a clue and did not use it. This is the calibration failure seen again.
+4. **Key: this test could not show a key effect.** Every scored claim was an octave, fifth or twelfth above the bass, and those prices never look at the key. "A wrong key cost nothing" is true by construction.
+5. **The overall calibration mark was too easy.** A program that always answers "no" also passes it.
+6. **"Wrong key 0%" and "wrong bar 0%" mostly repeat "it found the note"**, because the method allows one note per slot.
+7. **Peeling "37% at best"** is the best plain peel. One variant with re-fit and the check reached 16%.
+8. **On the real song, "equal level" means as loud as the whole mix in that slot.**
+Held up under the audit: pass marks were fixed before the scored runs; no answer leakage was found; the disclosed crash fix was verified by hash; solving the parts together beats peeling, even after 40 re-fits; the real-song failures stand.
